@@ -9,8 +9,8 @@
 2.  "   wants in finding a beautician 
 3.  "   wants when at the appointment
 4. Beautician wants when making a schedule
-5.     "      wants in creating profile
-6.     "      wants when picking customers
+5.   "      wants in creating profile
+6.   "      wants when picking customers
 
 ### Ramon:
 - Clarify user story = statement of a user, their problem, and solution
