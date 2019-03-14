@@ -25,6 +25,5 @@
   - Have rights to delete/ban users/beauticians based on reports
 
 ### Ronny: 
-- I like where this brainstorming is going. 
-- We need more categories 
+- Lets contact beauticians on Reddit for more feedback.
 
