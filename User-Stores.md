@@ -1,5 +1,3 @@
-- Jeter Gutierrez 
-
 1. As a Student i want to track my progress along the way at all times so that I can report to my authority.
 
 2. As a professor I want to view the work that is tracked so that i can evaluate where the majority of the time is spent.
@@ -18,4 +16,4 @@
 
 9. As a student I want to modify the log messages that are being added to the period that is being tracked, so that my teacher can see the "minutes" of how my time is spent, although I understand that I am not allowed to modify that log once i switch over to monitoring a different section.
 
-10. As an professional I want the ability to create a new course with its own design compass and roster of students because i teach multiple classes/ manage multiple projects.
+10. As an professional I want the ability to create a new course with its own design compass and roster of students because i teach multiple classes/ manage multiple projects. -Jeter Gutierrez
