@@ -1,1 +1,1 @@
-Welcome to the BarbershopAppointmentApp wiki!
+Welcome to the Universal Design Compass wiki!
