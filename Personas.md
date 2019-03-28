@@ -1,7 +1,9 @@
+# Joshua Ng
+### by Abraham Bruce Villaroman
+
 ![alt text](https://res.cloudinary.com/dyeerzayu/image/upload/v1553809853/edit/joshua.jpg "Joshua Ng")
 
 ## Facts/Demographic
-- name: Joshua Ng
 - age: 21
 - occupation: student/eboard member of school cultural group
 - interests: architecture,graphic design, photography
