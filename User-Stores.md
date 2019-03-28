@@ -39,4 +39,4 @@
 
 9. As a designer, I want to understand where I'm spending most of my time in a what step during the design process by keeping a timer of each session im working under stage.
 
-10.As a designer, I want to have roles in who does what for each member in the group during a stage in the development process.
+10. As a designer, I want to have roles in who does what for each member in the group during a stage in the development process.
