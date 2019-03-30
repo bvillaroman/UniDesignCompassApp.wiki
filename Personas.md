@@ -40,3 +40,24 @@ Working for SAFE Masood typically speaks with an average of 50 people, during th
 - Spend more time with his wife and daugher feeling contempt with his daily work.
 - Spend less time with one on one updating in order to manage more cases.
 
+# Nicole Terri
+### by Ronuel Diaz
+![](https://media.istockphoto.com/photos/happiness-translates-into-beauty-picture-id610678842?k=6&m=610678842&s=612x612&w=0&h=QA3ZVcH2VzYlrUKjtjMHwBJ6YzQRYDHCztYrjuOPb8w=)
+
+**Age:** 27
+
+**Occupation:** Middle School Teacher
+
+**Interests:** Teaching, Promotion of Learning and Personal Development
+
+## Behaviors
+* Creates expectations for her students.
+* Encourages her students to learn on their own.
+* Keeps track of students progress in their education.
+* Gives parents a monthly status update of their children.
+
+## Needs and Goals
+* Spend less time during class taking notes on students.
+* Give students the freedom to log their own progress during their assignments
+* Have easy access to student records
+* Have access to visual material illustrating students works. 
