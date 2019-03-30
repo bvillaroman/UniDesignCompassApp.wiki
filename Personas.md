@@ -32,7 +32,7 @@
 
 
 ## Facts and Demographics
-Masood Iman is 52 years old and works as a case manager for "SAFE LLC," lives in Istanbul Turkey with his wife and 20 year old daughter. He enjoys going on long jogs on the beach and feeding the stray cats he can't avoid in Turkey. 
+Masood Iman is 52 years old and works as a case manager for "SAFE LLC," lives in Istanbul Turkey with his wife and 20 year old daughter. He enjoys going on long jogs on the beach and feeding the stray cats he can't avoid in Turkey. He lives on 77K a year. 
 ## Behaviors
 Working for SAFE Masood typically speaks with an average of 50 people, during their meetings they discuss the process to handles specific domestic cases in terms of where the level of protection is and what the next step should be. A lot of his time is spent speaking with each of the members within each group to find out how much progress they have made in each case and where they stand in relation to the victims. Masood feels like he could help out more people if he didn't have to speak with all memebers of every case in order to be up to date with the progress of each case/investigation. 
 ## Needs and Goals
