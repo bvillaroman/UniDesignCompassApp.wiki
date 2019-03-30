@@ -1,3 +1,4 @@
+# Jeter Gutierrez
 1. As a Student i want to track my progress along the way at all times so that I can report to my authority. -Jeter Gutierrez
 
 2. As a professor I want to view the work that is tracked so that i can evaluate where the majority of the time is spent. -Jeter Gutierrez
