@@ -41,7 +41,7 @@ Working for SAFE Masood typically speaks with an average of 50 people, during th
 - Spend less time with one on one updating in order to manage more cases.
 
 # Nicole Terri
-
+## by Ronuel Diaz
 ![](https://media.istockphoto.com/photos/happiness-translates-into-beauty-picture-id610678842?k=6&m=610678842&s=612x612&w=0&h=QA3ZVcH2VzYlrUKjtjMHwBJ6YzQRYDHCztYrjuOPb8w=)
 
 **Age:** 27
