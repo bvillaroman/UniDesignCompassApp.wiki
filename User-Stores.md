@@ -41,3 +41,26 @@
 9. As a designer, I want to understand where I'm spending most of my time in a what step during the design process by keeping a timer of each session im working under stage.
 
 10. As a designer, I want to have roles in who does what for each member in the group during a stage in the development process.
+
+# Kelly Lu
+1. As a student I want to take notes during meetings to look back on what was said.
+
+2. As a teacher I want to look at a graphical representation of the time my students spent on each design step, so I can easily see where the students should spend more time working.
+
+3. As a teacher I want to be able to give feedback to the students, so the students can improve upon their design.
+
+4. As a student I want to be able to upload related images to the project so that the entire group and go back and look at to review or make changes to in the next meeting. 
+
+5. As a teacher I want to be able to create custom design processes to save and share with my students. 
+
+6. As a teacher I would like to download the analysis page as a pdf to have a physical copy. 
+
+7. As a student I would like a page containing all the meetings for a specific design to easily view the contents of the meetings. 
+
+8. As a teacher I would like a page almost like a file manager to group classes and projects together and easily view specific active and inactive projects.
+
+9. As a teacher I would like the compass to work as a stopwatch and a timer given that the meeting cannot go past a certain time.
+
+10.  As a student I would like to manually submit the times to each design section given that there was a problem that prevented the student from using the app during the physical meeting. 
+
+*NOTE*: Student and teacher can be interchangeable with worker and manager. 
