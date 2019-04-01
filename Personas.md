@@ -1,5 +1,5 @@
 # Joshua Ng
-### by Abraham Bruce Villaroman
+## by Abraham Bruce Villaroman
 
 ![alt text](https://res.cloudinary.com/dyeerzayu/image/upload/v1553809853/edit/joshua.jpg "Joshua Ng")
 
@@ -65,3 +65,25 @@ Working for SAFE Masood typically speaks with an average of 50 people, during th
 * Give students the freedom to log their own progress during their assignments
 * Have easy access to student records
 * Have access to visual material illustrating students works.
+
+# Janessa Blane
+## Kelly Lu
+![Janessa Blane](https://i.imgur.com/OLhTwVv.png)
+## Facts/Demographic
+- Age: 30
+- Occupation: Architect and community leader
+- Interests: Modern Art, Design, Travel
+- Income: 91k
+- Location: San Francisco, California
+
+## Behaviors
+- Works closely with clients to learn about clients’ objectives, budget, and specific requirements for their project.
+- Works with engineers, urban planners, landscape architects, construction representatives and interior designers to design, plan, and develop a space. 
+- Research trends, laws and regulations of the area.
+- Create blueprints and models of the structure. 
+
+## Needs & Goals:
+- Need to keep track of what is said during meetings with client, engineers, and coworkers to go back to review.
+- Save images of blueprints and models to be reviewed and given critique.
+- Make sure time is well spent on focused discussion and design processes.
+- Guide young interns through the design process without having to physically be present throughout their meetings. Observe and give feedback on their progress. 
