@@ -64,3 +64,25 @@
 10.  As a student I would like to manually submit the times to each design section given that there was a problem that prevented the student from using the app during the physical meeting. 
 
 *NOTE*: Student and teacher can be interchangeable with worker and manager. 
+
+# Ronuel Diaz
+
+1. As an individual user, I would like to download a timeline of my log to keep offline for my own convience. 
+
+2. As a teacher, I would like to have access to my students timelines with images and videos previewing at different stages of the timeline.
+
+3. As a guest user, I would like to try the design compass to get an understanding of how useful it might be for my business. 
+
+4. As a student, I would like to access my camera for quick video and image capture during the design process.
+
+5. As a teacher, I would like to download my students timelines as a bundle(zip) for educational use.  
+
+6. As a general user, I would like to have a tutorial guide me through the user interface for ease of access.
+
+7. As a general user, I would like to pause a design process and continue at a later time with out losing my log data so i can come back to it when i want to take a break.
+
+8. As a general user, I want to be able to share my design process publicly onto a social media site to allow others to view my progress. 
+
+9. As a teacher, I would like to share students progress with parents by sending them a link to their child's design compass to give them an insight on their child's progress .
+
+10. As a student, I want to be able to access the site on my mobile phone for portability and on the go data logging.
