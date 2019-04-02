@@ -86,3 +86,25 @@
 9. As a teacher, I would like to share students progress with parents by sending them a link to their child's design compass to give them an insight on their child's progress .
 
 10. As a student, I want to be able to access the site on my mobile phone for portability and on the go data logging.
+
+# Ramon Petgrave
+
+1. As a Project Manager, I want to have all of my teams use a central interface.
+
+2. As a Project Manager, I want to see the documentation of my teams' works in a central interface.
+
+3. As a Project Manager, I want to account for the time my teams spend on their sub-projects and tasks.
+
+4. As an Enginnering Project Manager, I want to export and report pertinent team logs to my client, for accountability purposes.
+
+5. As an Engineer, I want to document I want to be able to communicate in my logs issues I faced in the process.
+
+6. As an Engineering Project Manager, I want to collect useful metrics on the my teams' design processes.
+
+7. As an administrator, I want to be able to retroactively edit Design Process Logs.
+
+8. As a PRoject Manager, I want a way for other managers to view the Design Process Logs of all teams in real time.
+
+9. As an Engineer, I want to do my Design Process Logs in ways expressive enough, but faster than formal, language.
+
+10. As an Engineer, I want to only answer pred-defined questions about my Design Process, rather than provide a general summary.
