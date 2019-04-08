@@ -87,3 +87,24 @@ Working for SAFE Masood typically speaks with an average of 50 people, during th
 - Save images of blueprints and models to be reviewed and given critique.
 - Make sure time is well spent on focused discussion and design processes.
 - Guide young interns through the design process without having to physically be present throughout their meetings. Observe and give feedback on their progress. 
+
+# Ramon Petgrave
+## Jessica Andrews
+![Jessica Andrews](https://us.123rf.com/450wm/langstrup/langstrup1801/langstrup180100335/94302587-african-businesswoman-watching-a-business-colleague-work-while-sitting-together-at-an-office-table-w.jpg?ver=6)
+## Facts/Demographic
+- Age: 42
+- Occupation: Writer/Producer Team Lead
+- Interests: Historical Dramas, Music, Traveling
+- Income: 275k
+- Location: Chicago, Illinois
+
+## Behaviors
+- Work and meet with team of writers to generate ideas.
+- Work and meet with other producers to plan programs and campaigns.
+- Track ideas and their potentials.
+- Develop formulas for composing, or producing, new works.
+## Needs & Goals:
+- An organized way to keep track of work with different teams.
+- An organized way to give feedback to the different teams.
+- Guide managed teams through any formulaic composition process.
+- Keep track of usage statistics on the secret formulas.
