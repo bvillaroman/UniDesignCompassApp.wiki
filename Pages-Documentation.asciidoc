@@ -1,4 +1,4 @@
-# Documentation for /pages
+# Documentation for ../pages/..
 :toc:
 
 ## About
