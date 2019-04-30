@@ -50,6 +50,38 @@ How to use header:
 
 == layout
 
+layout is a component that functions as a wrapper for all of the pages in the application. It wraps the content of a page within the header and footer component. 
+
+Example:
+```html
+const Layout = ({ children }) => (
+ <>
+  <Header siteTitle="anyTitle" />
+  <main>{children}</main>
+  <Footer />
+ </>
+);
+```
+
+The siteTitle is obtained using Gatsby's StaticQuery component and a graphql query:
+```html
+import { StaticQuery, graphql } from 'gatsby'
+...
+<StaticQuery
+ query={graphql`
+   query SiteTitleQuery {
+     site {
+       siteMetadata {
+         title
+       }
+     }
+   }
+ }
+...
+/>
+...
+```
+
 == seo
 
 == SignIn
