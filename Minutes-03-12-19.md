@@ -1,5 +1,7 @@
 # Purpose: Identifying User Stories
 
+**Change in direction. NO LONGER WORKING ON BARBERSHOP --> UNIVERSAL COMPASS DESIGN**
+
 ### Jeter:
 - So far, there are 2 types of users {customer, beauticians}. Each of these users will identify with a problem and we need to solve them.
 
