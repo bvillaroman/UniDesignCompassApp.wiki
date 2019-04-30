@@ -24,8 +24,28 @@ NOTE: Accordion is utilized in ../pages/Profile.js
 == compassForm
 
 == footer
+- Kelly
+
+footer is a static component that creates exactly what it is, a footer, for the page. 
+
+How to use footer:
+```html
+<Footer />
+```
 
 == header
+- Kelly
+
+header is a the header component for the pages. It contains a Navbar with links to pages on the site:
+. About
+. Compass
+. Analytics
+. Login / Profile & Logout (depending on if user is logged in. This is done by checking authentication.)
+
+How to use header:
+```html
+<Header siteTitle="MyTitle"/>
+```
 
 == layout
 
