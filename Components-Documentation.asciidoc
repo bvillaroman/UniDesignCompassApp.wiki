@@ -1,0 +1,34 @@
+= Documentation of /components/...
+:toc:
+
+== Accordion
+- Kelly
+
+Accordion is a component that organizes content within collapsible items. Only one item can be collapsed at any given time. As a default, each item body contains a _cancel_ button that will close the section. 
+
+Accordion in composed of 2 components: accordion.js and accordionSection.js. accordion.js is the wrapper of accordionSection.js (therefore it is the child of accordion.js). accordionSection.js contains the content of the collapsed item. accordion.js allows the item to be collapsed. 
+
+To use Accordion wrap the content in the Accordion tag. To create a section, use div with attributes _label_ and _change_. These will be what shows up, horizontally, on the section before collapsing. The content of the section will be contained in the div. 
+
+```html
+<Accordion>
+  <div label="item1" change="item1">Content</div>
+  <div label="item2" change="item2">Content</div>
+  <div label="item3" change="item3">Content</div>
+</Accordion>
+```
+NOTE: Accordion is utilized in ../pages/Profile.js
+
+== BarChart & ResponsiveBarChart
+
+== compassForm
+
+== footer
+
+== header
+
+== layout
+
+== seo
+
+== SignIn
