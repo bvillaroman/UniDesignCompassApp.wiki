@@ -1,0 +1,21 @@
+# Documentation for /pages
+:toc:
+
+## About
+- Kelly
+
+## Analytics
+
+## Compass
+
+## Create
+
+## HomePage
+- Kelly
+
+## Login
+
+## SignUp
+
+## Profile
+- Kelly
