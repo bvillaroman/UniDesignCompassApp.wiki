@@ -37,6 +37,7 @@ How to use footer:
 - Kelly
 
 header is a the header component for the pages. It contains a Navbar with links to pages on the site:
+
 . About
 . Compass
 . Analytics
