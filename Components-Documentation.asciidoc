@@ -21,7 +21,10 @@ NOTE: Accordion is utilized in ../pages/Profile.js
 
 == BarChart & ResponsiveBarChart
 
+== Phase
+
 == compassForm
+
 
 == footer
 - Kelly
