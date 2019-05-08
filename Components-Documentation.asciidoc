@@ -22,7 +22,7 @@ NOTE: Accordion is utilized in ../pages/Profile.js
 == BarChart & ResponsiveBarChart
 
 == Phase
-Phase is a component that is used in ../pages/Compass.js, it manages the rendering of a phase in the Compass with all of its attributes. Each phase is mapped from a phase from this.state.CompassPhases which is passed through in the Compass.js page, as well as the handler functions. 
+Phase is a component that is used in ../pages/Compass.js, it manages the rendering of a phase in the Compass with all of its attributes. Each phase is mapped from a phase from this.state.CompassPhases which is passed through in the Compass.js page, as well as the handler functions. In the way Phase is used it is a child of a Compass Component.
 
 Phase is composed of a Timer component for keeping track of the time spent in each phase. It also handles the logic required to store any logs into the phases as they are updated. It makes use of space by shifting the entry box as the phase changes so that scrolling is not necessary.
 
