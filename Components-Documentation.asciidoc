@@ -28,7 +28,7 @@ Phase is composed of a Timer component for keeping track of the time spent in ea
 
 Phase uses the library react-compound-timer in order to perform the timing operations. All of the additional components that are used in the Phase are within a Timer Component that has to be initialized with the correct initial time and also has hook functions for the essential functions: pause,stop,start.
 Example Initializing Timer Component
-``` 
+```html 
 <Timer
                 initialTime={this.props.phase.time}
                 startImmediately={false}
