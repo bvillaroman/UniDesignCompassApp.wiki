@@ -1,5 +1,5 @@
 # Theme
-The theme of the Universal Design Compass is based on the idea of a compass. A compass is typically associated with direction and the sea. 
+The theme of the Universal Design Compass is based on the idea of a compass. A compass is typically associated with direction and the sea. So what we want the users to perceive is that the Universal Design Compass will act as a compass to users who are navigating through their journey of creating a product.  
 
 The homepage is a good example depicting this theme. The first image users see is the image of the sea, the turbulent waves, and the sky. In the corner is the image of a compass. Note that the image is in black and white. This creates contrast with the rest of the page which is in color. This especially gives emphasis to the content at the center of the image: DESIGN COMPASS to facilitate  Creation. The button below this words is in the color blue, providing contrast and bringing the attention of the user to the words Begin.
 
