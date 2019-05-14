@@ -46,8 +46,7 @@ Example Initializing Timer Component
 == footer
 - Kelly
 
-footer is a static component that creates exactly what it is, a footer, for the page. 
-
+footer is a static component that creates exactly what it is, a footer, for the page It contains the copyright.
 How to use footer:
 ```html
 <Footer />
@@ -56,12 +55,63 @@ How to use footer:
 == header
 - Kelly
 
-header is a the header component for the pages. It contains a Navbar with links to pages on the site:
+header is a the header component for the pages. It contains a Navbar with links to pages on the site.
 
+To check if the user is logged in or not, we check if user is authenticated. This is passed in via redux:
+```js
+const Header = (props) => {
+...
+  {props.isAuthenticated ? signedIn(props) : signedOut(props)}
+...
+}
+
+Header.propsTypes = {
+  isAuthenticated: PropTypes.bool,
+  authenticateUser: PropTypes.func
+}
+
+const mapStateToProps = ({ state }) => ({
+  isAuthenticated: state.isAuthenticated
+})
+```
+
+If logged in, signedIn() is called and the navbar displays:
+. Create Compass
+. Dashboard
+. Profile
+. Logout
+
+```html
+const signedIn = (props) =>  (
+  <React.Fragment>
+    <NavItem className="nav-link"><Link style={styles.link} activeStyle={styles.linkActive} rel="create" to="/Create">Create Compass</Link></NavItem>
+    <NavItem className="nav-link"><Link style={styles.link} activeStyle={styles.linkActive} rel="dashboard" to="/Dashboard">Dashboard</Link></NavItem>
+    <NavItem className="nav-link"><Link style={styles.link} activeStyle={styles.linkActive} rel="profile" to="/Profile">Profile</Link></NavItem>
+    <NavItem className="nav-link"><Link style={styles.link} rel="logout" to="/" onClick={() => { props.logOutUser(); navigate("/"); }}>Logout</Link></NavItem>
+  </React.Fragment>
+)
+```
+Logout requires the function logOutUser to be passed in:
+```js
+const mapDispatchToProps = dispatch => ({
+  logOutUser: () => dispatch(logOutUser())
+})
+```
+
+
+
+If logged out, signedOut() is called and the navbar displays:
 . About
-. Compass
-. Analytics
-. Login / Profile & Logout (depending on if user is logged in. This is done by checking authentication.)
+. Login
+
+```html
+const signedOut = (props) => ( 
+  <React.Fragment>
+    <NavItem className="nav-link"><Link style={styles.link} activeStyle={styles.linkActive} rel="about" to="/About">About</Link></NavItem>
+    <NavItem className="nav-link"><Link style={styles.link} activeStyle={styles.linkActive} rel="login" to="/Login">Login</Link></NavItem>
+  </React.Fragment>
+)
+```
 
 How to use header:
 ```html
