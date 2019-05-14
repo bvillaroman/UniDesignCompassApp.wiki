@@ -19,6 +19,23 @@ To use Accordion wrap the content in the Accordion tag. To create a section, use
 ```
 NOTE: Accordion is utilized in ../pages/Profile.js
 
+== ListProcesses
+To list all of the processes/projects of a user, we need the ProcessCard and the ProcessFeed. 
+
+```html
+const ProcessCard = ({process: {id,name,date_end}, selectProcess  }) => (
+  <Card key={ id }>
+    <Card.Body>
+      <Card.Title>{ name }</Card.Title>
+        <Link to={`/Process/${id}`}>View Compass</Link>
+    </Card.Body>
+    <Card.Footer>
+      <small className="text-muted">Last updated { date_end }</small>
+    </Card.Footer>
+  </Card>
+);
+```
+NOTE: Accordion is utilized in ../pages/Profile.js and in ../pages/Dashboard.js
 == BarChart & ResponsiveBarChart
 
 == Phase
