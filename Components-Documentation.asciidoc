@@ -6,7 +6,113 @@
 
 Accordion is a component that organizes content within collapsible items. Only one item can be collapsed at any given time. As a default, each item body contains a _cancel_ button that will close the section. 
 
-Accordion in composed of 2 components: accordion.js and accordionSection.js. accordion.js is the wrapper of accordionSection.js (therefore it is the child of accordion.js). accordionSection.js contains the content of the collapsed item. accordion.js allows the item to be collapsed. 
+Accordion in composed of 2 components: accordion.js and accordionSection.js. accordion.js is the wrapper of accordionSection.js (therefore it is the child of accordion.js). accordionSection.js contains the content of the collapsed item. 
+```javascript
+class AccordionSection extends Component {
+  static propTypes = {
+    children: PropTypes.instanceOf(Object).isRequired,
+    isOpen: PropTypes.bool.isRequired,
+    label: PropTypes.string.isRequired,
+    change: PropTypes.string.isRequired,
+    onClick: PropTypes.func.isRequired,
+  };
+
+  onClick = () => {
+    this.props.onClick(this.props.label, this.props.change);
+  };
+
+  render() {
+    const {onClick, props: { isOpen, label, change }} = this;
+
+    return (
+      <div style={{
+          background: isOpen ? '#EBEBEB' : '#FFFFFF',
+          borderTop: '1px solid #008f68',
+          // borderBottom: '1px solid #008f68',
+          padding: '5px 10px',
+        }}>
+        <div onClick={onClick} style={{ cursor: 'pointer' }}>
+          <div className="row">
+            <h3 className="label col-3">{label}</h3>
+            <span className="col-6">{change}</span>
+            <div style={{ float: 'right' }}>
+              {!isOpen && <span>&#9650;</span>}
+              {isOpen && <span>&#9660;</span>}
+            </div>
+          </div>
+        </div>
+        {isOpen && (
+          <div
+            style={{
+              background: '#EBEBEB',
+              marginTop: 10,
+              padding: '10px 20px',
+            }}>
+            {this.props.children}
+            <input className="cancel" value="Cancel" type="button" onClick={onClick}/>
+          </div>
+        )}
+      </div>
+    );
+  }
+}
+
+export default AccordionSection;
+
+```
+
+accordion.js keeps track of which section is clicked on, and therefore open. In turn accordion can collapse all others sections when one is open.
+```javascript
+class Accordion extends Component {
+  static propTypes = {
+    children: PropTypes.instanceOf(Object).isRequired,
+  };
+
+  constructor(props) {
+    super(props);
+    const openSections = {};
+    this.state = { openSections };
+  }
+
+  onClick = label => {
+    const {
+      state: { openSections },
+    } = this;
+
+    const isOpen = !!openSections[label];
+
+    this.setState({
+      openSections: {
+        [label]: !isOpen
+      }
+    });
+  };
+
+  render() {
+    const {
+      onClick,
+      props: { children },
+      state: { openSections },
+    } = this;
+
+    return (
+      <div style={{  }}>
+        {children.map(child => (
+          <AccordionSection
+            isOpen={!!openSections[child.props.label]}
+            label={child.props.label}
+            change={child.props.change}
+            onClick={onClick}
+          >
+            {child.props.children}
+          </AccordionSection>
+        ))}
+      </div>
+    );
+  }
+}
+export default Accordion;
+``` 
 
 To use Accordion wrap the content in the Accordion tag. To create a section, use div with attributes _label_ and _change_. These will be what shows up, horizontally, on the section before collapsing. The content of the section will be contained in the div. 
 
