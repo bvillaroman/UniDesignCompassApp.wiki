@@ -22,6 +22,8 @@ NOTE: Accordion is utilized in ../pages/Profile.js
 == ListProcesses
 To list all of the processes/projects of a user, we need the ProcessCard and the ProcessFeed. 
 
+The ProcessCard is simply a react-bootstrap Card containing all of the information of a single Project/Process: title, link to compass, and the last time the compass was updated. 
+
 ```html
 const ProcessCard = ({process: {id,name,date_end}, selectProcess  }) => (
   <Card key={ id }>
@@ -35,7 +37,49 @@ const ProcessCard = ({process: {id,name,date_end}, selectProcess  }) => (
   </Card>
 );
 ```
-NOTE: Accordion is utilized in ../pages/Profile.js and in ../pages/Dashboard.js
+ProcessFeed is a react component that displays all of the user's processes/projects. 
+
+ProcessFeed contains a single state called processes. When the component is rendered for the first time, componentDidMount() is called and sets the state by pulling from the props.
+
+```javascript
+componentDidMount(){
+  const processes      = this.props.processes ? this.createProcesses(this.props.processes)
+                         : [];
+                         
+  this.setState({ processes });
+}
+```
+
+Given that this.props.processes are not null, the function createProcesses() is called. This function maps all of the processes to another function createCard().
+```javascript
+createProcesses = (processes) => (processes.map((process,index) => (this.createCard(process,index))));
+```
+
+createCard creates an html element of tag ProcessCard. Through this journey we see that the state processes is actually a list of html proccess card elements.
+```javascript
+createCard = (process,index) => <ProcessCard process={process} selectProcess={this.props.selectProcess} key={index}/>
+```
+
+ProcessFeed returns:
+```html
+return (
+  <React.Fragment>
+    {this.showProcessCards()}
+  </React.Fragment>
+);
+```
+this.showProccessCards() displays either a notification stating the user has no processes or displays the users processes in card formation.
+```javascript
+  showProcessCards = () => {
+    const {processes} = this.state;
+    if(processes.length < 1) {
+      return (<span>You have not created any Processes!</span>);
+    } else {
+      return (<CardColumns>{ processes }</CardColumns>);
+    }
+  }
+```
+
 == BarChart & ResponsiveBarChart
 
 == Phase
