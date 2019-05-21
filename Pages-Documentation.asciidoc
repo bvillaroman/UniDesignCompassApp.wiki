@@ -6,9 +6,6 @@
 
 About is a static page displaying the Universal Design Compass mission, team, and contact.
 
-## Create
-- Ramon
-
 ## Compass
 - Jeter and Abraham
 
