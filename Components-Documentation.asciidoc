@@ -125,6 +125,8 @@ To use Accordion wrap the content in the Accordion tag. To create a section, use
 ```
 NOTE: Accordion is utilized in ../pages/Profile.js
 
+== Compass
+
 == ListProcesses
 To list all of the processes/projects of a user, we need the ProcessCard and the ProcessFeed. 
 
@@ -188,6 +190,8 @@ this.showProccessCards() displays either a notification stating the user has no 
 
 == BarChart & ResponsiveBarChart
 
+== Graph
+
 == Phase
 Phase is a component that is used in ../pages/Compass.js, it manages the rendering of a phase in the Compass with all of its attributes. Each phase is mapped from a phase from this.state.CompassPhases which is passed through in the Compass.js page, as well as the handler functions. In the way Phase is used it is a child of a Compass Component.
 
@@ -207,7 +211,7 @@ Example Initializing Timer Component
             >
 ```
 
-== compassForm
+== LogCard
 
 
 == footer
@@ -322,3 +326,23 @@ import { StaticQuery, graphql } from 'gatsby'
 == seo
 
 == SignIn
+
+== SpinningWheel
+
+The component SpinningWheel is essentially a div stylized to look like a spinning wheel intended to let users know that the page is loading. 
+```javascript
+const SpinningWheel = (props) => {
+  const style = {
+      position: 'fixed',
+      zIndex: '1020',
+      top: '50%',
+      left: '50%',
+      width:'5em',
+      height: '5em',
+      marginTop: '-2.5em',
+      marginLeft: '-2.5em'
+  }
+  return (<div style={style} className={'spinner-grow text-info'}></div>);
+}
+```
+
