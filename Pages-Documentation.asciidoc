@@ -1,0 +1,302 @@
+# Documentation for /pages/...
+:toc:
+
+## About
+- Kelly
+
+About is a static page displaying the Universal Design Compass mission, team, and contact.
+
+## Create
+- Ramon
+
+## Compass
+- Jeter and Abraham
+
+## Dashboard
+- Abraham
+
+## Create
+- Abraham
+[ReadMe to the Create Page](docs/Pages/Create/Create.MD)
+
+## Process
+- Abraham
+
+## HomePage
+- Kelly
+
+The homepage is exactly what it is, a home page. It contains a lot of stylistic elements to capture the attention of the user and to help the user to understand what the Universal Compass Design is all about. 
+
+## Login
+
+## SignUp
+
+## Profile
+- Kelly
+
+The profile displays the user's projects and user settings. They are able to access all of their compasses via this page and edit their name, phone number and email. 
+
+Tabs from react-bootstrap is utilized to tab through the projects and user settings. 
+```html
+import { Tab, Tabs } from 'react-bootstrap';
+
+class Profile extends Component {
+...
+  render() {
+    ...
+    return (
+      ...
+      <Tabs defaultActiveKey="projects" transitions={false} style={{width:100 + "%"}}>
+        <Tab eventKey="projects" title="Projects">
+          <h2 className="text-center">Processes</h2>
+          {/*...*/}
+        </Tab>
+        <Tab eventKey="settings" title="Settings">
+          <h2 className="text-center">General Account Settings</h2>
+          {/*...*/}
+        </Tab>
+      </Tabs>
+    );
+  }
+}
+```
+
+First and foremost, user data is vital to the functionality of this page and therefore user information must be passed into this component via redux. Since we are using redux, we must also pass in functions to update the user information in redux. 
+```javascript
+const mapStateToProps = ({state}) => ({
+  isAuthenticated: state.isAuthenticated,
+  user: state.user
+});
+const mapDispatchToProps = dispatch => ({
+  authenticateUser: (auth) => dispatch(authenticateUser(auth)),
+  updateUser: (user) => dispatch(updateUserRedux(user))
+});
+
+export default connect(mapStateToProps, mapDispatchToProps)(Profile);
+```
+
+In componentDidMount, we load the data of the user and set it to state. 
+```javascript
+componentDidMount() {
+  // load data of user and set to state
+  const { first_name, last_name, email, phone_number, processes, username } = this.props.user;
+  this.setState({first_name, last_name, email, phone_number, processes, username});
+  // set the current state of the user as what has to be updated
+  this.setState({
+    update: {
+      first_name: first_name,
+      last_name: last_name,
+      email: email,
+      phone_number: phone_number,
+      username: username
+    }
+  });
+}
+```
+
+The first tab is the list of all user processes so that the user can see and edit any processes that they have worked on. This basically calls on the component ProcessFeed and passes in the user processes as props. 
+```html
+<Tab eventKey="projects" title="Projects">
+  <h2 className="text-center">Processes</h2>
+    {this.props.user.processes ? <ProcessFeed processes={this.props.user.processes.items}/> : null}
+</Tab>
+```
+
+The second tab is the general account settings of the user which utilizes the component Accordion so that the user can only edit one attribute at a time. The user can edit their name, email, password, and phone number. 
+```html
+<Tab eventKey="settings" title="Settings">
+  <h2 className="text-center">General Account Settings</h2>
+  <div id="account-settings" className="container">
+    <Accordion>
+      <div label="Name" change={`${first_name} ${last_name}`}>
+        <form>
+         First Name:
+         <input className="col input-text" type="text" name="first_name" defaultValue={first_name} onChange={this.handleChange}/>
+         Last Name:
+         <input className="col input-text" type="text" name="last_name" defaultValue={last_name} onChange={this.handleChange}/>
+        </form>
+        <input className="submit" value="Submit Changes" type="button" onClick={this.submitName}/>
+      </div>
+
+      <div label="E-Mail" change={email}>
+        <form>
+         E-Mail:
+         <input className="col input-text" type="email" name="email" defaultValue={email} onChange={this.handleChange}/>
+        </form>
+        <input className="submit" value="Submit Changes" type="button" onClick={this.submitEmail}/>
+        <div id="verify" style={{display: "none"}}>
+          <form>
+           Enter Code:
+           <input className="col input-text" type="text" name="verification_code" onChange={this.handlePasswordCode}></input>
+          </form>
+          <input className="submit" value="Submit" type="button" onClick={this.submitVerify}></input>
+        </div>
+      </div>
+
+      <div label="Password" change="**********">
+        <form>
+         Current Password:
+         <input className="col input-text" type="password" name="oldPass" defaultValue="" onChange={this.handlePasswordCode}/>
+         New Password:
+         <input className="col input-text" type="password" name="newPass" defaultValue="" onChange={this.handlePasswordCode}/>
+         Confirm Password:
+         <input className="col input-text" type="password" name="repPass" defaultValue="" onChange={this.handlePasswordCode}/>
+        </form>
+        <input className="submit" value="Submit Changes" type="button" onClick={this.submitPassword}/>
+      </div>
+
+      <div label="Phone Number" change={phone_number}>
+        <form>
+         Phone Number:
+         <input className="col input-text" type="tel" name="phone_number" defaultValue={phone_number} onChange={this.handleChange}/>
+        </form>
+        <input className="submit" value="Submit Changes" type="button" onClick={this.submitPhoneNumber}/>
+      </div>
+    </Accordion>
+  </div>
+</Tab>
+```
+
+To edit the users name, the user must submit a new name that is in some way different from their current name. These new values are saved in this.state.update. The name then has to be updated in dynamodb, redux, and cognito. 
+```javascript
+  submitName = () => {
+    if ((this.state.update.first_name !== this.state.first_name) ||
+        (this.state.update.last_name !== this.state.last_name)) {
+      updateUser({
+        // update data saved in dynamodb
+        id: this.props.user.id,
+        first_name: this.state.update.first_name,
+        last_name: this.state.update.last_name
+      });
+      // update data in cognito
+      this.props.updateUser({
+        first_name: this.state.update.first_name,
+        last_name: this.state.update.last_name,
+        email: this.state.email,
+        phone_number: this.state.phone_number,
+        processes: this.state.processes,
+        username: this.state.username
+      });
+      getUserbyUsername(this.state.username).then(res => {
+        console.log(res);
+        const user = res.data.getUser;
+        this.props.authenticateUser(user);
+      });
+    }
+  }
+```
+
+To edit the user's email, they must submit an email different from the one they current have. Amplify then has to be updated with the new email but this email has to be verified.
+```javascript
+  submitEmail = () => {
+    if (this.state.update.email !== this.state.email) {
+      //update amplify
+      Auth.currentAuthenticatedUser().then(user => {
+        Auth.updateUserAttributes(user, {
+          email: this.state.update.email
+        }).then(res => {
+          // verification code is sent to email. 
+          // Now display form for user to submit verification code 
+          this.showVerification();
+        });
+      });
+    }
+  }
+```
+showVerification() displays the form for the user to submit the verification code.
+
+```javascript
+  showVerification = () => {
+    var x = document.getElementById("verify");
+    x.style.display = "block";
+  }
+```
+
+when the verification is submitted, use the amplify function Auth.verifyCurrentUserAttributeSubmit() to authenticate the code. Then we can update the user's email in dynamodb, cognito, and redux. 
+
+```javascript
+  submitVerify = () => {
+    // To verify attribute with the code
+    Auth.verifyCurrentUserAttributeSubmit("email", this.state.verification_code)
+    .then(() => {
+         console.log('email verified');
+         //update data saved in dynamodb
+         updateUser({
+           id: this.props.user.id,
+           email: this.state.update.email
+         });
+         // update data in cognito
+         this.props.updateUser({
+           first_name: this.state.first_name,
+           last_name: this.state.last_name,
+           email: this.state.update.email,
+           phone_number: this.state.phone_number,
+           processes: this.state.processes,
+           username: this.state.username
+         });
+         // update data in redux
+         getUserbyUsername(this.state.username).then(res => {
+           console.log(res);
+           const user = res.data.getUser;
+           this.props.authenticateUser(user);
+         });
+    }).catch(e => {
+         console.log('failed with error', e);
+    });
+  }
+```
+
+To edit the user's password, we have to check if the old password matches the new password. We then have call the amplify method Auth.changePassword() to verify the old password matches the current password and then change to the new password.  
+```javascript
+  // amplify to change password
+  submitPassword = () => {
+    if(this.state.newPass === this.state.repPass) {
+      Auth.currentAuthenticatedUser()
+        .then(user => {
+          return Auth.changePassword(user, this.state.oldPass, this.state.newPass);
+        })
+        .then(data => console.log(data))
+        .catch(err => console.log(err));
+    }
+    else {
+      alert("Passwords dont match");
+      return;
+    }
+  }
+```
+
+To edit the user's phone number, sumbit a valid phone number then update the user's phone number in amplify cognito, dynamodb, and redux. We do not verify the phone number, although we could via amplify, because the user's phone number is not utilized for anything.
+```javascript
+  submitPhoneNumber = () => {
+    if (this.state.update.phone_number !== this.state.phone_number) {
+      //update amplify
+      Auth.currentAuthenticatedUser().then(user => {
+        Auth.updateUserAttributes(user, {
+          phone_number: this.state.update.phone_number
+        }).then(res => {
+          // update data saved in dynamodb
+          console.log(res)
+          updateUser({
+            id: this.props.user.id,
+            phone_number: this.state.update.phone_number
+          });
+          // update data in cognito
+          this.props.updateUser({
+            first_name: this.state.first_name,
+            last_name: this.state.last_name,
+            email: this.state.email,
+            phone_number: this.state.update.phone_number,
+            processes: this.state.processes,
+            username: this.state.username
+          });
+          getUserbyUsername(this.state.username).then(res => {
+            console.log(res);
+            const user = res.data.getUser;
+            this.props.authenticateUser(user);
+          });
+        }).catch(err => alert("phone number is not in the correct format"));
+      });
+    }
+  }
+```
+
