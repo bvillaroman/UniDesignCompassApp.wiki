@@ -322,11 +322,6 @@ import { StaticQuery, graphql } from 'gatsby'
 />
 ...
 ```
-
-== seo
-
-== SignIn
-
 == SpinningWheel
 
 The component SpinningWheel is essentially a div stylized to look like a spinning wheel intended to let users know that the page is loading. 
