@@ -25,8 +25,12 @@ About is a static page displaying the Universal Design Compass mission, team, an
 The homepage is exactly what it is, a home page. It contains a lot of stylistic elements to capture the attention of the user and to help the user to understand what the Universal Compass Design is all about. 
 
 ## Login
+This page is the typical login in screen allowing the user to signin to their compass account.
+-Ronuel
 
 ## SignUp
+This page allows users to sign up for a new compass account. It takes the users First and Last name, an email, a password, and a phone number. 
+-Ronuel
 
 ## Profile
 - Kelly
